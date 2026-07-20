@@ -1,0 +1,12 @@
+{
+  "name": "decodelabs-p4-docker",
+  "version": "1.0.0",
+  "description": "DecodeLabs Project 4 - Containerization with Docker",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test tests/app.test.js"
+  },
+  "author": "DecodeLabs Intern",
+  "license": "MIT"
+}
