@@ -7,6 +7,6 @@
     "start": "node src/index.js",
     "test": "node --test tests/app.test.js"
   },
-  "author": "DecodeLabs Intern",
+  "author": "Muhammad Farhan (Intern)",
   "license": "MIT"
 }

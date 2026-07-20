@@ -158,4 +158,4 @@ The pipeline runs automatically on every `push` to `main`:
 
 ## 👨‍💻 Author
 
-**DecodeLabs Intern** | Batch 2026
+**Muhammad Farhan** | Intern | Batch 2026
